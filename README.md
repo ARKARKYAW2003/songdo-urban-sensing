@@ -18,6 +18,12 @@ Built as a team project (5 students, one station each) for *Signal and System De
 ![S3 vs KMA](docs/figures/S3_vs_KMA.png)
 *Our filtered output compared with the KMA reference.*
 
+## Documents
+
+- [`docs/Songdo_Urban_Sensing_Final_Report.pdf`](docs/Songdo_Urban_Sensing_Final_Report.pdf): the full 22-page report (design, equations, results).
+- [`docs/Songdo_Urban_Sensing_Demo.pptx`](docs/Songdo_Urban_Sensing_Demo.pptx): the 13-slide demo deck with the videos.
+- [`docs/evidence_matlab_figures/`](docs/evidence_matlab_figures): screenshots of the real MATLAB runs for every scenario.
+
 ## The signal chain
 
 Every station uses the same seven stages:
@@ -79,7 +85,7 @@ integration/   mock_receiver.py, post_telemetry.py
 tools/         Python helpers (telemetry generation, merge and validation)
 telemetry/     reference run: S1..S5 JSON/CSV and SensorGrid_ALL
 demo_videos/   captioned screen recordings
-docs/figures/  result figures
+docs/          final report, demo deck, result figures, MATLAB run screenshots
 ```
 
 ## Honest limits
