@@ -1,0 +1,14 @@
+
+=== Songdo Urban Sensing: automated preflight (10 checks) ===
+ 1  PASS Station and channel registry (5 stations, 20 channels)     5 stations, 20 channels
+ 2  PASS Haversine distance accuracy across Songdo coordinates      1 deg lat = 111.2 km, stations 538 to 4076 m apart
+ 3  PASS Outlier detection and quality-flag assignment              7 of 7 cases match
+ 4  PASS Quantization noise variance and 6.02B+1.76 dB SQNR         B=8: 50.2 dB (theory 49.9), var ratio 1.001; B=12: 74.1 dB (theory 74.0), var ratio 0.998; B=16: 98.0 dB (theory 98.1), var ratio 1.001; 
+ 5  PASS FIR coefficient symmetry and linear phase                  symmetry 8.7e-18, phase deviation 1.8e-15 rad, delay 25 samples
+ 6  PASS Causal block streaming equals batch filtering              state carried: max error 0.0e+00, state reset: 4.05
+ 7  PASS ZOH analytical step response stability (|a| < 1)           S1-1: a = 0.99377, b = 0.01558, tr = 1.76 s, ts = 3.2 s
+ 8  PASS One-sided FFT amplitude with Hann coherent-gain fix        peak 2.000 at 62.5 Hz (expected 2.0 at 62.5 Hz)
+ 9  PASS Dual-threshold hysteresis state latching                   2 edges for one event, latched while between thresholds
+10  PASS Sensor Grid JSON export schema validity                    5 packets, 6780 records valid
+=== 10 / 10 passed ===
+ans = 1

@@ -1,0 +1,9 @@
+# MATLAB / OS
+*.asv
+*.autosave
+slprj/
+.DS_Store
+Thumbs.db
+__pycache__/
+# runner outputs are regenerated (telemetry/ is committed as a reference run)
+outputs/

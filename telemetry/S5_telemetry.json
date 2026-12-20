@@ -1,0 +1,970 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-10-25T00:00:00Z",
+  "station_id": "STATION_WATERFRONT_CANAL",
+  "latitude": 37.398,
+  "longitude": 126.621,
+  "records": [
+    {
+      "timestamp": "2026-10-22T15:00:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.107,
+      "filtered_value": 2.178,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:00:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.031,
+      "filtered_value": 11.0,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:00:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.892,
+      "filtered_value": 28.266,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:00:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 2.096,
+      "filtered_value": 3.005,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:01:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.111,
+      "filtered_value": 2.107,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:01:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 10.946,
+      "filtered_value": 11.0,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:01:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.5,
+      "filtered_value": 27.839,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:01:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 2.333,
+      "filtered_value": 3.434,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:02:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.114,
+      "filtered_value": 2.114,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:02:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 10.982,
+      "filtered_value": 11.0,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:02:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.742,
+      "filtered_value": 28.103,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:02:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 2.427,
+      "filtered_value": 3.635,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:03:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.122,
+      "filtered_value": 2.121,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:03:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.126,
+      "filtered_value": 11.0,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:03:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.772,
+      "filtered_value": 28.135,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:03:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 2.807,
+      "filtered_value": 4.048,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:04:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.134,
+      "filtered_value": 2.128,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:04:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 10.992,
+      "filtered_value": 11.0,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:04:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.327,
+      "filtered_value": 27.649,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:04:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 2.741,
+      "filtered_value": 3.936,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:05:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.142,
+      "filtered_value": 2.135,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:05:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 10.991,
+      "filtered_value": 11.0,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:05:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.646,
+      "filtered_value": 27.997,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:05:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 2.963,
+      "filtered_value": 4.592,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:06:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.146,
+      "filtered_value": 2.142,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:06:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.016,
+      "filtered_value": 11.001,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:06:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.332,
+      "filtered_value": 27.654,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:06:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 3.048,
+      "filtered_value": 4.121,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:07:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.149,
+      "filtered_value": 2.149,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:07:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.037,
+      "filtered_value": 11.001,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:07:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.786,
+      "filtered_value": 28.149,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:07:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 3.202,
+      "filtered_value": 4.343,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:08:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.157,
+      "filtered_value": 2.156,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:08:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 10.99,
+      "filtered_value": 11.001,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:08:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.655,
+      "filtered_value": 28.006,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:08:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 3.605,
+      "filtered_value": 4.603,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:09:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.168,
+      "filtered_value": 2.163,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:09:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 10.97,
+      "filtered_value": 11.002,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:09:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.609,
+      "filtered_value": 27.956,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:09:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 3.718,
+      "filtered_value": 5.115,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:10:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.177,
+      "filtered_value": 2.17,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:10:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 10.902,
+      "filtered_value": 11.003,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:10:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.522,
+      "filtered_value": 27.86,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:10:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 7.818,
+      "filtered_value": 15.134,
+      "unit": "NTU",
+      "quality_flag": "OUT_OF_RANGE"
+    },
+    {
+      "timestamp": "2026-10-22T15:11:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.18,
+      "filtered_value": 2.177,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:11:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.02,
+      "filtered_value": 11.003,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:11:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.563,
+      "filtered_value": 27.905,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:11:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 3.839,
+      "filtered_value": 9.273,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:12:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.183,
+      "filtered_value": 2.184,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:12:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.029,
+      "filtered_value": 11.004,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:12:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.615,
+      "filtered_value": 27.96,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:12:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 4.198,
+      "filtered_value": 5.691,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:13:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.191,
+      "filtered_value": 2.19,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:13:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 10.975,
+      "filtered_value": 11.005,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:13:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.317,
+      "filtered_value": 27.635,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:13:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 4.482,
+      "filtered_value": 5.581,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:14:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.203,
+      "filtered_value": 2.197,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:14:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.026,
+      "filtered_value": 11.006,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:14:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.739,
+      "filtered_value": 28.094,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:14:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 4.637,
+      "filtered_value": 5.823,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:15:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.212,
+      "filtered_value": 2.204,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:15:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.055,
+      "filtered_value": 11.007,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:15:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.672,
+      "filtered_value": 28.021,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:15:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 4.929,
+      "filtered_value": 6.137,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:16:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.215,
+      "filtered_value": 2.211,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:16:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.04,
+      "filtered_value": 11.008,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:16:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.558,
+      "filtered_value": 27.895,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:16:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 5.058,
+      "filtered_value": 6.091,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:17:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.218,
+      "filtered_value": 2.218,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:17:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.005,
+      "filtered_value": 11.009,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:17:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.743,
+      "filtered_value": 28.097,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:17:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 5.277,
+      "filtered_value": 6.73,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:18:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.226,
+      "filtered_value": 2.225,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:18:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.003,
+      "filtered_value": 11.01,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:18:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.638,
+      "filtered_value": 27.981,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:18:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 5.295,
+      "filtered_value": 6.245,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:19:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.238,
+      "filtered_value": 2.232,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:19:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.121,
+      "filtered_value": 11.011,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:19:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.835,
+      "filtered_value": 28.195,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:19:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 5.629,
+      "filtered_value": 6.868,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:20:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.246,
+      "filtered_value": 2.239,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:20:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.077,
+      "filtered_value": 11.012,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:20:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.546,
+      "filtered_value": 27.879,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:20:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 16.011,
+      "filtered_value": 25.972,
+      "unit": "NTU",
+      "quality_flag": "OUT_OF_RANGE"
+    },
+    {
+      "timestamp": "2026-10-22T15:21:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.249,
+      "filtered_value": 2.246,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:21:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.039,
+      "filtered_value": 11.014,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:21:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.345,
+      "filtered_value": 27.658,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:21:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 5.813,
+      "filtered_value": 19.161,
+      "unit": "NTU",
+      "quality_flag": "OUT_OF_RANGE"
+    },
+    {
+      "timestamp": "2026-10-22T15:22:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.252,
+      "filtered_value": 2.253,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:22:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 10.996,
+      "filtered_value": 11.015,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:22:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.465,
+      "filtered_value": 27.789,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:22:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 6.168,
+      "filtered_value": 9.948,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:23:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.26,
+      "filtered_value": 2.259,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:23:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.131,
+      "filtered_value": 11.017,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:23:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.586,
+      "filtered_value": 27.92,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:23:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 5.984,
+      "filtered_value": 7.378,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:24:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.272,
+      "filtered_value": 2.266,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:24:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.01,
+      "filtered_value": 11.019,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:24:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.797,
+      "filtered_value": 28.149,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:24:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 6.482,
+      "filtered_value": 7.794,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:25:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.28,
+      "filtered_value": 2.273,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:25:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.001,
+      "filtered_value": 11.02,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:25:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.566,
+      "filtered_value": 27.896,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:25:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 6.693,
+      "filtered_value": 8.354,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:26:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.283,
+      "filtered_value": 2.28,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:26:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 10.986,
+      "filtered_value": 11.022,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:26:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.7,
+      "filtered_value": 28.04,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:26:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 6.701,
+      "filtered_value": 7.993,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:27:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.286,
+      "filtered_value": 2.287,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:27:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 10.949,
+      "filtered_value": 11.024,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:27:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.669,
+      "filtered_value": 28.005,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:27:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 6.967,
+      "filtered_value": 8.075,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:28:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.294,
+      "filtered_value": 2.293,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:28:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 10.95,
+      "filtered_value": 11.026,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:28:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.386,
+      "filtered_value": 27.695,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:28:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 7.391,
+      "filtered_value": 8.545,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:29:00.000Z",
+      "channel": "WATER_LEVEL_M",
+      "raw_value": 2.306,
+      "filtered_value": 2.3,
+      "unit": "m",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:29:00.000Z",
+      "channel": "WATER_TEMP_C",
+      "raw_value": 11.029,
+      "filtered_value": 11.028,
+      "unit": "degC",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:29:00.000Z",
+      "channel": "SALINITY_PSU",
+      "raw_value": 25.678,
+      "filtered_value": 28.012,
+      "unit": "PSU",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:29:00.000Z",
+      "channel": "TURBIDITY_NTU",
+      "raw_value": 7.36,
+      "filtered_value": 8.383,
+      "unit": "NTU",
+      "quality_flag": "GOOD"
+    }
+  ],
+  "synthetic_data": true
+}

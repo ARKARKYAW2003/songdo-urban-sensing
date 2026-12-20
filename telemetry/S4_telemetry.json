@@ -1,0 +1,5770 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-10-25T00:00:00Z",
+  "station_id": "STATION_TECHNOPARK_AIRQUALITY",
+  "latitude": 37.3812,
+  "longitude": 126.662,
+  "records": [
+    {
+      "timestamp": "2026-10-22T15:00:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.051,
+      "filtered_value": 15.051,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:00:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 25.002,
+      "filtered_value": 25.002,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:00:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.361,
+      "filtered_value": 419.361,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:00:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:01:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.027,
+      "filtered_value": 14.539,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:01:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.716,
+      "filtered_value": 25.859,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:01:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.275,
+      "filtered_value": 419.818,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:01:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.462,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:02:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 11.449,
+      "filtered_value": 13.509,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:02:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 30.206,
+      "filtered_value": 27.308,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:02:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.463,
+      "filtered_value": 419.7,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:02:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 45.029,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:03:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.357,
+      "filtered_value": 13.471,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:03:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 25.975,
+      "filtered_value": 26.975,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:03:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.737,
+      "filtered_value": 419.709,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:03:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 44.903,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:04:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.66,
+      "filtered_value": 13.909,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:04:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.271,
+      "filtered_value": 26.834,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:04:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.481,
+      "filtered_value": 419.663,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:04:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.362,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:05:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.791,
+      "filtered_value": 13.857,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:05:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.048,
+      "filtered_value": 27.043,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:05:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.895,
+      "filtered_value": 419.77,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:05:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.189,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:06:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.285,
+      "filtered_value": 13.908,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:06:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.394,
+      "filtered_value": 26.979,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:06:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 418.088,
+      "filtered_value": 419.333,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:06:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.361,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:07:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.8,
+      "filtered_value": 14.379,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:07:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.518,
+      "filtered_value": 26.441,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:07:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.203,
+      "filtered_value": 419.281,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:07:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.929,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:08:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.338,
+      "filtered_value": 14.375,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:08:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 25.231,
+      "filtered_value": 26.292,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:08:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.097,
+      "filtered_value": 419.553,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:08:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.916,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:09:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.635,
+      "filtered_value": 13.77,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:09:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.294,
+      "filtered_value": 26.697,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:09:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 418.26,
+      "filtered_value": 419.308,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:09:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 45.9,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:10:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.527,
+      "filtered_value": 13.717,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:10:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.793,
+      "filtered_value": 26.846,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:10:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 418.569,
+      "filtered_value": 419.043,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:10:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 45.724,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:11:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.084,
+      "filtered_value": 13.477,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:11:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 32.24,
+      "filtered_value": 28.015,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:11:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.357,
+      "filtered_value": 419.697,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:11:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 44.923,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:12:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.389,
+      "filtered_value": 13.395,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:12:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 30.63,
+      "filtered_value": 28.638,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:12:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 418.813,
+      "filtered_value": 419.619,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:12:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 44.649,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:13:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.478,
+      "filtered_value": 13.823,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:13:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 31.39,
+      "filtered_value": 29.869,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:13:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.67,
+      "filtered_value": 419.734,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:13:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.076,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:14:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.657,
+      "filtered_value": 14.227,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:14:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 25.892,
+      "filtered_value": 29.389,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:14:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.064,
+      "filtered_value": 419.895,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:14:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.423,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:15:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 16.089,
+      "filtered_value": 14.539,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:15:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.95,
+      "filtered_value": 29.82,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:15:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.914,
+      "filtered_value": 420.363,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:15:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.465,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:16:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.903,
+      "filtered_value": 14.903,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:16:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.768,
+      "filtered_value": 28.726,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:16:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.302,
+      "filtered_value": 420.352,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:16:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 49.677,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:17:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.144,
+      "filtered_value": 15.254,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:17:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 30.9,
+      "filtered_value": 28.78,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:17:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.036,
+      "filtered_value": 420.397,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:17:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:18:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.078,
+      "filtered_value": 14.574,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:18:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.158,
+      "filtered_value": 27.934,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:18:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.094,
+      "filtered_value": 420.282,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:18:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.58,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:19:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.615,
+      "filtered_value": 14.166,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:19:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.998,
+      "filtered_value": 28.555,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:19:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.234,
+      "filtered_value": 420.316,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:19:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.22,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:20:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.149,
+      "filtered_value": 13.978,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:20:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 29.12,
+      "filtered_value": 28.589,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:20:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 418.886,
+      "filtered_value": 419.91,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:20:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.593,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:21:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.697,
+      "filtered_value": 13.737,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:21:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 25.462,
+      "filtered_value": 28.328,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:21:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.675,
+      "filtered_value": 419.585,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:21:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 45.789,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:22:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.68,
+      "filtered_value": 13.444,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:22:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.372,
+      "filtered_value": 27.422,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:22:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.841,
+      "filtered_value": 419.746,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:22:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 44.813,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:23:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.309,
+      "filtered_value": 14.09,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:23:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 25.078,
+      "filtered_value": 27.006,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:23:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.59,
+      "filtered_value": 419.445,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:23:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.967,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:24:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.587,
+      "filtered_value": 14.284,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:24:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 24.109,
+      "filtered_value": 26.028,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:24:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.511,
+      "filtered_value": 419.701,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:24:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.615,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:25:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.225,
+      "filtered_value": 13.9,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:25:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 30.823,
+      "filtered_value": 26.369,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:25:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.379,
+      "filtered_value": 419.799,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:25:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.332,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:26:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.653,
+      "filtered_value": 13.691,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:26:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.901,
+      "filtered_value": 26.657,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:26:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 418.849,
+      "filtered_value": 419.634,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:26:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 45.636,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:27:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.384,
+      "filtered_value": 14.032,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:27:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 29.388,
+      "filtered_value": 27.26,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:27:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.507,
+      "filtered_value": 419.567,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:27:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.772,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:28:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.816,
+      "filtered_value": 14.133,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:28:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 30.983,
+      "filtered_value": 28.441,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:28:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.935,
+      "filtered_value": 420.036,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:28:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.11,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:29:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.037,
+      "filtered_value": 14.423,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:29:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 29.402,
+      "filtered_value": 29.499,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:29:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.422,
+      "filtered_value": 419.818,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:29:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.077,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:30:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.223,
+      "filtered_value": 14.623,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:30:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 30.265,
+      "filtered_value": 29.388,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:30:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.533,
+      "filtered_value": 420.049,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:30:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.742,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:31:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.59,
+      "filtered_value": 15.01,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:31:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.252,
+      "filtered_value": 29.258,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:31:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.148,
+      "filtered_value": 420.509,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:31:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:32:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 16.144,
+      "filtered_value": 15.162,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:32:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.082,
+      "filtered_value": 28.797,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:32:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.474,
+      "filtered_value": 420.902,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:32:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:33:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.331,
+      "filtered_value": 15.065,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:33:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.605,
+      "filtered_value": 28.121,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:33:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 422.087,
+      "filtered_value": 420.933,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:33:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:34:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.141,
+      "filtered_value": 15.086,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:34:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 29.47,
+      "filtered_value": 28.135,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:34:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 422.443,
+      "filtered_value": 421.537,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:34:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:35:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.587,
+      "filtered_value": 14.959,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:35:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 25.905,
+      "filtered_value": 27.263,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:35:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.341,
+      "filtered_value": 421.698,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:35:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 49.862,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:36:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.674,
+      "filtered_value": 14.576,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:36:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.633,
+      "filtered_value": 27.739,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:36:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 424.116,
+      "filtered_value": 422.292,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:36:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.585,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:37:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 18.274,
+      "filtered_value": 15.002,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:37:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 30.675,
+      "filtered_value": 28.457,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:37:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.143,
+      "filtered_value": 422.026,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:37:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:38:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.838,
+      "filtered_value": 15.103,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:38:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 29.195,
+      "filtered_value": 28.775,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:38:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 422.412,
+      "filtered_value": 422.091,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:38:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:39:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 16.08,
+      "filtered_value": 15.291,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:39:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 29.999,
+      "filtered_value": 28.881,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:39:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 423.45,
+      "filtered_value": 422.292,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:39:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:40:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 16.719,
+      "filtered_value": 15.917,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:40:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 31.802,
+      "filtered_value": 30.061,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:40:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 423.574,
+      "filtered_value": 422.739,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:40:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:41:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.71,
+      "filtered_value": 16.524,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:41:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 33.22,
+      "filtered_value": 30.978,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:41:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 423.16,
+      "filtered_value": 422.548,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:41:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 52.352,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:42:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 16.139,
+      "filtered_value": 16.097,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:42:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 30.173,
+      "filtered_value": 30.878,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:42:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 425.868,
+      "filtered_value": 423.693,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:42:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.251,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:43:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 16.855,
+      "filtered_value": 16.301,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:43:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 34.012,
+      "filtered_value": 31.841,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:43:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 426.685,
+      "filtered_value": 424.548,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:43:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.775,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:44:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 17.06,
+      "filtered_value": 16.497,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:44:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 32.676,
+      "filtered_value": 32.377,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:44:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 427.45,
+      "filtered_value": 425.348,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:44:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 52.281,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:45:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 78.095,
+      "filtered_value": 28.772,
+      "unit": "ug/m3",
+      "quality_flag": "SUSPECT_JUMP"
+    },
+    {
+      "timestamp": "2026-10-22T15:45:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 34.591,
+      "filtered_value": 32.934,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:45:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 428.348,
+      "filtered_value": 426.302,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:45:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 83.938,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:46:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 19.515,
+      "filtered_value": 29.533,
+      "unit": "ug/m3",
+      "quality_flag": "SUSPECT_JUMP"
+    },
+    {
+      "timestamp": "2026-10-22T15:46:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 36.806,
+      "filtered_value": 33.652,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:46:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 430.156,
+      "filtered_value": 427.702,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:46:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 85.9,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:47:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 21.248,
+      "filtered_value": 30.554,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:47:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 37.313,
+      "filtered_value": 35.079,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:47:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 431.019,
+      "filtered_value": 428.732,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:47:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 88.535,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:48:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 19.169,
+      "filtered_value": 31.017,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:48:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 37.563,
+      "filtered_value": 35.79,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:48:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 432.497,
+      "filtered_value": 429.894,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:48:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 89.729,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:49:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 20.7,
+      "filtered_value": 31.745,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:49:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 39.456,
+      "filtered_value": 37.146,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:49:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 435.08,
+      "filtered_value": 431.42,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:49:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 91.606,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:50:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 21.295,
+      "filtered_value": 20.385,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:50:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 41.296,
+      "filtered_value": 38.487,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:50:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 434.174,
+      "filtered_value": 432.585,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:50:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 62.309,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:51:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 24.175,
+      "filtered_value": 21.317,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:51:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 44.483,
+      "filtered_value": 40.022,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:51:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 439.339,
+      "filtered_value": 434.422,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:51:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 64.713,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:52:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 23.576,
+      "filtered_value": 21.783,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:52:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 43.203,
+      "filtered_value": 41.2,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:52:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 441.522,
+      "filtered_value": 436.523,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:52:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 65.914,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:53:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 25.999,
+      "filtered_value": 23.149,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:53:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 47.833,
+      "filtered_value": 43.254,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:53:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 443.441,
+      "filtered_value": 438.711,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:53:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 69.437,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:54:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 26.939,
+      "filtered_value": 24.397,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:54:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 50.704,
+      "filtered_value": 45.504,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:54:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 447.366,
+      "filtered_value": 441.169,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:54:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 72.655,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:55:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 27.541,
+      "filtered_value": 25.646,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:55:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 53.195,
+      "filtered_value": 47.884,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:55:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 450.198,
+      "filtered_value": 444.373,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:55:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 75.877,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:56:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 30.811,
+      "filtered_value": 26.973,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:56:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 53.968,
+      "filtered_value": 49.781,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:56:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 453.354,
+      "filtered_value": 447.176,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:56:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 79.3,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:57:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 31.183,
+      "filtered_value": 28.495,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:57:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 61.256,
+      "filtered_value": 53.391,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:57:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 455.268,
+      "filtered_value": 449.925,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:57:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 83.223,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:58:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 33.893,
+      "filtered_value": 30.073,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:58:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 57.846,
+      "filtered_value": 55.394,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:58:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 459.025,
+      "filtered_value": 453.042,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:58:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 87.295,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:59:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 35.561,
+      "filtered_value": 31.798,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:59:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 62.218,
+      "filtered_value": 57.697,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:59:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 462.879,
+      "filtered_value": 456.145,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T15:59:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 91.742,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:00:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 36.404,
+      "filtered_value": 33.57,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:00:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 65.751,
+      "filtered_value": 60.208,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:00:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 467.915,
+      "filtered_value": 459.688,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:00:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 96.313,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:01:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 36.899,
+      "filtered_value": 34.788,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:01:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 67.675,
+      "filtered_value": 62.949,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:01:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 469.615,
+      "filtered_value": 462.94,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:01:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 99.453,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:02:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 37.053,
+      "filtered_value": 35.962,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:02:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 69.602,
+      "filtered_value": 64.618,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:02:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 474.483,
+      "filtered_value": 466.783,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:02:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 101.0,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:03:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 39.957,
+      "filtered_value": 37.175,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:03:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 73.5,
+      "filtered_value": 67.749,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:03:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 479.866,
+      "filtered_value": 470.951,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:03:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 105.489,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:04:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 41.465,
+      "filtered_value": 38.356,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:04:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 70.778,
+      "filtered_value": 69.461,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:04:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 481.872,
+      "filtered_value": 474.75,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:04:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 110.0,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:05:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 42.578,
+      "filtered_value": 39.591,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:05:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 75.343,
+      "filtered_value": 71.38,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:05:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 485.784,
+      "filtered_value": 478.324,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:05:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 114.718,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:06:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 41.734,
+      "filtered_value": 40.558,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:06:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 76.021,
+      "filtered_value": 73.049,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:06:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 490.113,
+      "filtered_value": 482.424,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:06:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 118.412,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:07:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 44.571,
+      "filtered_value": 42.061,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:07:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 75.235,
+      "filtered_value": 74.175,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:07:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 492.735,
+      "filtered_value": 486.074,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:07:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 124.157,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:08:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 43.139,
+      "filtered_value": 42.697,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:08:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 79.478,
+      "filtered_value": 75.371,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:08:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 494.117,
+      "filtered_value": 488.924,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:08:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 126.588,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:09:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 45.46,
+      "filtered_value": 43.496,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:09:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 76.052,
+      "filtered_value": 76.426,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:09:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 498.519,
+      "filtered_value": 492.254,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:09:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 129.64,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:10:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 43.699,
+      "filtered_value": 43.721,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:10:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 81.079,
+      "filtered_value": 77.573,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:10:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 501.276,
+      "filtered_value": 495.352,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:10:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 130.497,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:11:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 43.304,
+      "filtered_value": 44.035,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:11:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 77.691,
+      "filtered_value": 77.907,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:11:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 503.226,
+      "filtered_value": 497.974,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:11:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 131.696,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:12:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 42.983,
+      "filtered_value": 43.717,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:12:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 74.523,
+      "filtered_value": 77.765,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:12:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 506.873,
+      "filtered_value": 500.802,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:12:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 130.482,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:13:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 42.85,
+      "filtered_value": 43.659,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:13:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 78.065,
+      "filtered_value": 77.482,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:13:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 507.77,
+      "filtered_value": 503.533,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:13:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 130.262,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:14:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 42.217,
+      "filtered_value": 43.01,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:14:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 75.333,
+      "filtered_value": 77.338,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:14:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 508.808,
+      "filtered_value": 505.59,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:14:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 127.783,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:15:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 40.656,
+      "filtered_value": 42.402,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:15:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 73.044,
+      "filtered_value": 75.731,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:15:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 508.776,
+      "filtered_value": 507.09,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:15:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 125.458,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:16:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 40.248,
+      "filtered_value": 41.791,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:16:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 73.182,
+      "filtered_value": 74.829,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:16:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 509.771,
+      "filtered_value": 508.399,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:16:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 123.124,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:17:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 40.984,
+      "filtered_value": 41.391,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:17:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 72.134,
+      "filtered_value": 74.352,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:17:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 509.903,
+      "filtered_value": 509.005,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:17:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 121.596,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:18:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 37.894,
+      "filtered_value": 40.4,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:18:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 68.636,
+      "filtered_value": 72.466,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:18:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 510.353,
+      "filtered_value": 509.522,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:18:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 117.809,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:19:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 35.634,
+      "filtered_value": 39.083,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:19:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 68.091,
+      "filtered_value": 71.018,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:19:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 507.169,
+      "filtered_value": 509.194,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:19:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 112.779,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:20:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 35.561,
+      "filtered_value": 38.064,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:20:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 66.199,
+      "filtered_value": 69.649,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:20:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 508.581,
+      "filtered_value": 509.155,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:20:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 108.887,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:21:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 33.659,
+      "filtered_value": 36.746,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:21:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 64.484,
+      "filtered_value": 67.909,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:21:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 502.863,
+      "filtered_value": 507.774,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:21:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 103.852,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:22:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 34.403,
+      "filtered_value": 35.43,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:22:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 61.641,
+      "filtered_value": 65.81,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:22:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 502.338,
+      "filtered_value": 506.261,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:22:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 101.0,
+      "filtered_value": 3.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:23:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 31.138,
+      "filtered_value": 34.079,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:23:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 57.859,
+      "filtered_value": 63.655,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:23:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 499.344,
+      "filtered_value": 504.059,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:23:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 97.625,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:24:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 31.691,
+      "filtered_value": 33.29,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:24:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 51.602,
+      "filtered_value": 60.357,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:24:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 496.199,
+      "filtered_value": 501.865,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:24:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 95.591,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:25:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 26.851,
+      "filtered_value": 31.548,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:25:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 53.728,
+      "filtered_value": 57.863,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:25:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 494.569,
+      "filtered_value": 499.062,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:25:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 91.098,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:26:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 26.788,
+      "filtered_value": 30.174,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:26:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 50.924,
+      "filtered_value": 55.151,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:26:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 490.377,
+      "filtered_value": 496.565,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:26:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 87.554,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:27:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 27.379,
+      "filtered_value": 28.769,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:27:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 47.576,
+      "filtered_value": 52.338,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:27:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 486.619,
+      "filtered_value": 493.421,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:27:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 83.931,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:28:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 26.854,
+      "filtered_value": 27.913,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:28:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 46.046,
+      "filtered_value": 49.975,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:28:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 483.09,
+      "filtered_value": 490.171,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:28:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 81.722,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:29:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 23.685,
+      "filtered_value": 26.311,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:29:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 43.655,
+      "filtered_value": 48.386,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:29:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 479.393,
+      "filtered_value": 486.809,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:29:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 77.593,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:30:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 23.992,
+      "filtered_value": 25.74,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:30:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 42.809,
+      "filtered_value": 46.202,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:30:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 476.08,
+      "filtered_value": 483.112,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:30:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 76.118,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:31:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 19.685,
+      "filtered_value": 24.319,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:31:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 38.853,
+      "filtered_value": 43.788,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:31:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 472.149,
+      "filtered_value": 479.466,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:31:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 72.454,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:32:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 19.024,
+      "filtered_value": 22.648,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:32:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 40.651,
+      "filtered_value": 42.403,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:32:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 469.454,
+      "filtered_value": 476.033,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:32:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 68.145,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:33:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 20.518,
+      "filtered_value": 21.381,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:33:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 37.739,
+      "filtered_value": 40.742,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:33:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 462.815,
+      "filtered_value": 471.978,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:33:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 64.877,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:34:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 20.012,
+      "filtered_value": 20.646,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:34:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 33.941,
+      "filtered_value": 38.799,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:34:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 460.802,
+      "filtered_value": 468.26,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:34:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 62.982,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:35:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 16.673,
+      "filtered_value": 19.182,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:35:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 37.725,
+      "filtered_value": 37.782,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:35:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 457.5,
+      "filtered_value": 464.544,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:35:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 59.207,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:36:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 16.727,
+      "filtered_value": 18.591,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:36:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 35.04,
+      "filtered_value": 37.019,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:36:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 455.155,
+      "filtered_value": 461.145,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:36:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 57.681,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:37:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 18.393,
+      "filtered_value": 18.464,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:37:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 35.133,
+      "filtered_value": 35.916,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:37:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 449.309,
+      "filtered_value": 457.116,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:37:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 57.356,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:38:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.103,
+      "filtered_value": 17.381,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:38:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 32.667,
+      "filtered_value": 34.901,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:38:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 447.267,
+      "filtered_value": 454.007,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:38:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 54.563,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:39:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.651,
+      "filtered_value": 16.509,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:39:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 29.583,
+      "filtered_value": 34.03,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:39:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 446.609,
+      "filtered_value": 451.168,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:39:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 52.313,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:40:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.596,
+      "filtered_value": 16.294,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:40:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.643,
+      "filtered_value": 32.213,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:40:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 442.446,
+      "filtered_value": 448.157,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:40:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.758,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:41:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.079,
+      "filtered_value": 15.764,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:41:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 31.409,
+      "filtered_value": 31.487,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:41:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 438.373,
+      "filtered_value": 444.801,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:41:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:42:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 16.836,
+      "filtered_value": 15.453,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:42:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 33.663,
+      "filtered_value": 31.193,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:42:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 436.961,
+      "filtered_value": 442.331,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:42:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:43:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.322,
+      "filtered_value": 15.097,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:43:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.124,
+      "filtered_value": 30.084,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:43:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 437.611,
+      "filtered_value": 440.4,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:43:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:44:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.444,
+      "filtered_value": 15.056,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:44:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 29.57,
+      "filtered_value": 30.082,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:44:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 432.324,
+      "filtered_value": 437.543,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:44:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:45:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.53,
+      "filtered_value": 14.842,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:45:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.536,
+      "filtered_value": 30.06,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:45:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 431.229,
+      "filtered_value": 435.3,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:45:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 49.474,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:46:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.045,
+      "filtered_value": 14.836,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:46:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 29.352,
+      "filtered_value": 29.649,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:46:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 430.499,
+      "filtered_value": 433.725,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:46:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 49.452,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:47:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.223,
+      "filtered_value": 14.313,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:47:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.307,
+      "filtered_value": 28.378,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:47:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 428.671,
+      "filtered_value": 432.067,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:47:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.71,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:48:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.29,
+      "filtered_value": 14.506,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:48:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.101,
+      "filtered_value": 28.173,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:48:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 425.454,
+      "filtered_value": 429.635,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:48:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.355,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:49:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.88,
+      "filtered_value": 14.394,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:49:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.141,
+      "filtered_value": 27.887,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:49:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 424.796,
+      "filtered_value": 428.13,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:49:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.979,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:50:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.312,
+      "filtered_value": 14.55,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:50:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 30.335,
+      "filtered_value": 28.247,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:50:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 425.259,
+      "filtered_value": 426.936,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:50:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.5,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:51:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.689,
+      "filtered_value": 14.679,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:51:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.61,
+      "filtered_value": 28.099,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:51:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 423.528,
+      "filtered_value": 425.542,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:51:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.929,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:52:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.598,
+      "filtered_value": 14.354,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:52:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 30.912,
+      "filtered_value": 28.82,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:52:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 423.999,
+      "filtered_value": 424.607,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:52:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.845,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:53:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.75,
+      "filtered_value": 14.446,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:53:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.856,
+      "filtered_value": 29.171,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:53:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 423.494,
+      "filtered_value": 424.215,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:53:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.152,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:54:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.326,
+      "filtered_value": 14.135,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:54:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.405,
+      "filtered_value": 29.224,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:54:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 422.171,
+      "filtered_value": 423.69,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:54:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.116,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:55:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.977,
+      "filtered_value": 13.868,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:55:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.367,
+      "filtered_value": 28.83,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:55:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 424.66,
+      "filtered_value": 423.57,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:55:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.226,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:56:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 16.008,
+      "filtered_value": 14.132,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:56:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 30.839,
+      "filtered_value": 29.276,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:56:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 422.312,
+      "filtered_value": 423.327,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:56:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.106,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:57:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.981,
+      "filtered_value": 14.408,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:57:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.026,
+      "filtered_value": 28.499,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:57:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.173,
+      "filtered_value": 422.762,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:57:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.028,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:58:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.046,
+      "filtered_value": 14.268,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:58:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 32.923,
+      "filtered_value": 29.512,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:58:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 423.053,
+      "filtered_value": 422.674,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:58:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.559,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:59:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.862,
+      "filtered_value": 14.375,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:59:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.098,
+      "filtered_value": 29.451,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:59:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 422.172,
+      "filtered_value": 422.674,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T16:59:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.916,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:00:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.086,
+      "filtered_value": 14.397,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:00:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.926,
+      "filtered_value": 29.162,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:00:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.321,
+      "filtered_value": 421.806,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:00:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.989,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:01:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.596,
+      "filtered_value": 13.914,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:01:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.528,
+      "filtered_value": 28.7,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:01:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.045,
+      "filtered_value": 421.553,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:01:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.38,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:02:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.81,
+      "filtered_value": 13.88,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:02:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.329,
+      "filtered_value": 28.561,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:02:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.532,
+      "filtered_value": 421.424,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:02:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.266,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:03:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.913,
+      "filtered_value": 14.053,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:03:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.533,
+      "filtered_value": 27.283,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:03:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.377,
+      "filtered_value": 420.889,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:03:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.844,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:04:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.646,
+      "filtered_value": 14.41,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:04:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.301,
+      "filtered_value": 27.323,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:04:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 417.877,
+      "filtered_value": 420.03,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:04:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.034,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:05:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.689,
+      "filtered_value": 14.131,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:05:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.696,
+      "filtered_value": 27.677,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:05:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.712,
+      "filtered_value": 420.108,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:05:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.102,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:06:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.99,
+      "filtered_value": 14.41,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:06:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 31.965,
+      "filtered_value": 28.365,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:06:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.945,
+      "filtered_value": 419.888,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:06:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.032,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:07:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.679,
+      "filtered_value": 14.184,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:07:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 23.597,
+      "filtered_value": 27.819,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:07:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.496,
+      "filtered_value": 419.881,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:07:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.278,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:08:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.414,
+      "filtered_value": 13.884,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:08:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.775,
+      "filtered_value": 27.867,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:08:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 418.917,
+      "filtered_value": 419.589,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:08:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.279,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:09:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.218,
+      "filtered_value": 13.198,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:09:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.818,
+      "filtered_value": 27.97,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:09:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.209,
+      "filtered_value": 419.856,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:09:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 43.994,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:10:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.187,
+      "filtered_value": 13.698,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:10:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.181,
+      "filtered_value": 27.867,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:10:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 417.85,
+      "filtered_value": 419.283,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:10:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 45.659,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:11:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.818,
+      "filtered_value": 13.663,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:11:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.216,
+      "filtered_value": 26.918,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:11:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.409,
+      "filtered_value": 419.176,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:11:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 45.544,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:12:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.034,
+      "filtered_value": 14.134,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:12:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.267,
+      "filtered_value": 27.451,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:12:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.098,
+      "filtered_value": 418.897,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:12:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.114,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:13:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.662,
+      "filtered_value": 14.584,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:13:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.101,
+      "filtered_value": 27.517,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:13:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.08,
+      "filtered_value": 419.329,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:13:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.612,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:14:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.162,
+      "filtered_value": 14.772,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:14:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 25.89,
+      "filtered_value": 26.931,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:14:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.753,
+      "filtered_value": 419.438,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:14:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 49.241,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:15:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.553,
+      "filtered_value": 14.846,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:15:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 30.439,
+      "filtered_value": 27.383,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:15:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 418.711,
+      "filtered_value": 419.61,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:15:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 49.485,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:16:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.696,
+      "filtered_value": 14.821,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:16:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.891,
+      "filtered_value": 27.518,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:16:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.126,
+      "filtered_value": 419.754,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:16:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 49.404,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:17:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.307,
+      "filtered_value": 14.876,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:17:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.123,
+      "filtered_value": 27.489,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:17:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.276,
+      "filtered_value": 419.989,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:17:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 49.586,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:18:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.325,
+      "filtered_value": 14.408,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:18:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.431,
+      "filtered_value": 27.755,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:18:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.636,
+      "filtered_value": 419.901,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:18:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.028,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:19:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.135,
+      "filtered_value": 14.203,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:19:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.811,
+      "filtered_value": 27.939,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:19:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.75,
+      "filtered_value": 419.9,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:19:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.344,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:20:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.03,
+      "filtered_value": 13.499,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:20:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.844,
+      "filtered_value": 27.22,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:20:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.326,
+      "filtered_value": 420.423,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:20:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 44.995,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:21:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.774,
+      "filtered_value": 13.514,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:21:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.786,
+      "filtered_value": 27.399,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:21:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.744,
+      "filtered_value": 420.546,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:21:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 45.048,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:22:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.962,
+      "filtered_value": 13.045,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:22:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.29,
+      "filtered_value": 27.832,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:22:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.369,
+      "filtered_value": 420.765,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:22:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 43.484,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:23:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.267,
+      "filtered_value": 13.034,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:23:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.912,
+      "filtered_value": 27.729,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:23:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.41,
+      "filtered_value": 420.52,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:23:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 43.445,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:24:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.006,
+      "filtered_value": 13.608,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:24:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.797,
+      "filtered_value": 28.126,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:24:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.161,
+      "filtered_value": 420.402,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:24:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 45.359,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:25:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.657,
+      "filtered_value": 14.133,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:25:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.81,
+      "filtered_value": 28.319,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:25:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.919,
+      "filtered_value": 420.32,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:25:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.111,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:26:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.024,
+      "filtered_value": 13.783,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:26:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 30.291,
+      "filtered_value": 28.62,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:26:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.084,
+      "filtered_value": 420.188,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:26:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 45.944,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:27:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.899,
+      "filtered_value": 13.971,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:27:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 30.832,
+      "filtered_value": 29.128,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:27:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.084,
+      "filtered_value": 419.931,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:27:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.568,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:28:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.645,
+      "filtered_value": 14.046,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:28:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.64,
+      "filtered_value": 29.074,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:28:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 418.963,
+      "filtered_value": 419.842,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:28:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.82,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:29:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.258,
+      "filtered_value": 14.096,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:29:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.214,
+      "filtered_value": 28.957,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:29:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 418.617,
+      "filtered_value": 419.733,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:29:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.988,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:30:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.111,
+      "filtered_value": 14.187,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:30:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.002,
+      "filtered_value": 28.796,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:30:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 418.589,
+      "filtered_value": 419.267,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:30:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.291,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:31:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.184,
+      "filtered_value": 14.419,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:31:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.575,
+      "filtered_value": 28.053,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:31:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.743,
+      "filtered_value": 419.399,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:31:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.064,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:32:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.659,
+      "filtered_value": 14.771,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:32:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 30.277,
+      "filtered_value": 27.941,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:32:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.379,
+      "filtered_value": 419.458,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:32:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 49.238,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:33:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.515,
+      "filtered_value": 15.145,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:33:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 25.693,
+      "filtered_value": 27.552,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:33:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.707,
+      "filtered_value": 419.607,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:33:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:34:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.04,
+      "filtered_value": 14.902,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:34:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 25.952,
+      "filtered_value": 27.1,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:34:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.685,
+      "filtered_value": 419.82,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:34:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 49.673,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:35:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.313,
+      "filtered_value": 14.542,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:35:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.624,
+      "filtered_value": 27.224,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:35:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 418.969,
+      "filtered_value": 419.896,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:35:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 48.475,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:36:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.974,
+      "filtered_value": 14.3,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:36:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.475,
+      "filtered_value": 27.404,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:36:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.381,
+      "filtered_value": 419.824,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:36:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.668,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:37:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.457,
+      "filtered_value": 14.06,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:37:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.23,
+      "filtered_value": 26.995,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:37:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.359,
+      "filtered_value": 420.02,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:37:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.866,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:38:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.612,
+      "filtered_value": 13.879,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:38:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 24.256,
+      "filtered_value": 26.707,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:38:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.563,
+      "filtered_value": 419.991,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:38:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.265,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:39:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.526,
+      "filtered_value": 14.177,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:39:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 24.242,
+      "filtered_value": 26.365,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:39:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.934,
+      "filtered_value": 420.041,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:39:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.255,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:40:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 16.37,
+      "filtered_value": 14.788,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:40:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 27.764,
+      "filtered_value": 26.393,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:40:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.627,
+      "filtered_value": 420.373,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:40:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 49.293,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:41:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.789,
+      "filtered_value": 15.351,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:41:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.229,
+      "filtered_value": 26.144,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:41:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.027,
+      "filtered_value": 420.502,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:41:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:42:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.572,
+      "filtered_value": 15.574,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:42:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.931,
+      "filtered_value": 25.884,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:42:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.676,
+      "filtered_value": 420.165,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:42:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:43:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.96,
+      "filtered_value": 15.444,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:43:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 23.435,
+      "filtered_value": 25.72,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:43:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.944,
+      "filtered_value": 420.442,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:43:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:44:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.384,
+      "filtered_value": 15.215,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:44:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 31.025,
+      "filtered_value": 27.077,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:44:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.771,
+      "filtered_value": 420.609,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:44:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 51.0,
+      "filtered_value": 2.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:45:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 11.61,
+      "filtered_value": 14.263,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:45:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 31.373,
+      "filtered_value": 27.798,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:45:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 421.564,
+      "filtered_value": 420.796,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:45:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.544,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:46:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.184,
+      "filtered_value": 13.542,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:46:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.64,
+      "filtered_value": 27.881,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:46:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 416.911,
+      "filtered_value": 419.973,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:46:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 45.14,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:47:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.847,
+      "filtered_value": 13.597,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:47:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.472,
+      "filtered_value": 28.189,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:47:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.08,
+      "filtered_value": 420.054,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:47:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 45.324,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:48:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 15.725,
+      "filtered_value": 13.95,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:48:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 23.096,
+      "filtered_value": 28.121,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:48:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.388,
+      "filtered_value": 419.943,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:48:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.5,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:49:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.351,
+      "filtered_value": 13.543,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:49:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.776,
+      "filtered_value": 27.671,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:49:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.863,
+      "filtered_value": 419.761,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:49:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 45.145,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:50:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.832,
+      "filtered_value": 13.988,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:50:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.865,
+      "filtered_value": 27.17,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:50:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.708,
+      "filtered_value": 419.59,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:50:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.626,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:51:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.764,
+      "filtered_value": 14.304,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:51:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 24.132,
+      "filtered_value": 26.668,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:51:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.42,
+      "filtered_value": 420.092,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:51:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 47.68,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:52:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.439,
+      "filtered_value": 14.022,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:52:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 26.02,
+      "filtered_value": 26.178,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:52:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.792,
+      "filtered_value": 420.034,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:52:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.74,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:53:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.611,
+      "filtered_value": 13.399,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:53:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 25.844,
+      "filtered_value": 26.727,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:53:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.026,
+      "filtered_value": 419.962,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:53:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 44.664,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:54:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.076,
+      "filtered_value": 13.544,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:54:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.073,
+      "filtered_value": 26.587,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:54:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.667,
+      "filtered_value": 419.922,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:54:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 45.148,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:55:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 14.444,
+      "filtered_value": 13.667,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:55:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 25.169,
+      "filtered_value": 25.848,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:55:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.032,
+      "filtered_value": 419.587,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:55:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 45.555,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:56:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 12.327,
+      "filtered_value": 13.379,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:56:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 29.413,
+      "filtered_value": 26.904,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:56:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.979,
+      "filtered_value": 419.899,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:56:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 44.598,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:57:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.64,
+      "filtered_value": 13.22,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:57:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 28.593,
+      "filtered_value": 27.418,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:57:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 420.438,
+      "filtered_value": 420.028,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:57:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 44.066,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:58:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 13.219,
+      "filtered_value": 13.341,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:58:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 29.08,
+      "filtered_value": 28.066,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:58:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.684,
+      "filtered_value": 419.96,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:58:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 44.471,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:59:00.000Z",
+      "channel": "PM25_UG_M3",
+      "raw_value": 16.34,
+      "filtered_value": 13.994,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:59:00.000Z",
+      "channel": "PM10_UG_M3",
+      "raw_value": 29.317,
+      "filtered_value": 28.314,
+      "unit": "ug/m3",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:59:00.000Z",
+      "channel": "CO2_NDIR_PPM",
+      "raw_value": 419.321,
+      "filtered_value": 419.891,
+      "unit": "ppm",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-22T17:59:00.000Z",
+      "channel": "AQI_CAI_LEVEL",
+      "raw_value": 46.647,
+      "filtered_value": 1.0,
+      "unit": "index",
+      "quality_flag": "GOOD"
+    }
+  ],
+  "synthetic_data": true
+}

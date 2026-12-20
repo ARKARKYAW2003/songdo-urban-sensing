@@ -1,0 +1,969 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-10-25T00:00:00Z",
+  "station_id": "STATION_TECHNOPARK_ACOUSTIC",
+  "latitude": 37.382,
+  "longitude": 126.656,
+  "records": [
+    {
+      "timestamp": "2026-10-02T12:00:00.000Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 66.55,
+      "filtered_value": 66.55,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:00.100Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 66.933,
+      "filtered_value": 66.933,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:00.200Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 66.441,
+      "filtered_value": 66.441,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:00.300Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 66.406,
+      "filtered_value": 66.406,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:00.400Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 66.652,
+      "filtered_value": 66.652,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:00.500Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 66.77,
+      "filtered_value": 66.77,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:00.600Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 66.842,
+      "filtered_value": 66.842,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:00.700Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.562,
+      "filtered_value": 67.562,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:00.800Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.139,
+      "filtered_value": 67.139,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:00.900Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.142,
+      "filtered_value": 67.142,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:01.000Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.319,
+      "filtered_value": 67.319,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:01.100Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.948,
+      "filtered_value": 67.948,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:01.200Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.32,
+      "filtered_value": 68.32,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:01.300Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.359,
+      "filtered_value": 68.359,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:01.400Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.835,
+      "filtered_value": 67.835,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:01.500Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.45,
+      "filtered_value": 67.45,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:01.600Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.152,
+      "filtered_value": 68.152,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:01.700Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.092,
+      "filtered_value": 68.092,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:01.800Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.186,
+      "filtered_value": 68.186,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:01.900Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.372,
+      "filtered_value": 68.372,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:02.000Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.638,
+      "filtered_value": 68.638,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:02.100Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.622,
+      "filtered_value": 68.622,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:02.200Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.561,
+      "filtered_value": 68.561,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:02.300Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.993,
+      "filtered_value": 68.993,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:02.400Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 69.288,
+      "filtered_value": 69.288,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:02.500Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.925,
+      "filtered_value": 68.925,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:02.600Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.972,
+      "filtered_value": 68.972,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:02.700Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.472,
+      "filtered_value": 68.472,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:02.800Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.911,
+      "filtered_value": 67.911,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:02.900Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.673,
+      "filtered_value": 68.673,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:03.000Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 69.001,
+      "filtered_value": 69.001,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:03.100Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.668,
+      "filtered_value": 68.668,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:03.200Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.645,
+      "filtered_value": 68.645,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:03.300Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 69.465,
+      "filtered_value": 69.465,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:03.400Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 69.338,
+      "filtered_value": 69.338,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:03.500Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.632,
+      "filtered_value": 68.632,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:03.600Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 69.395,
+      "filtered_value": 69.395,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:03.700Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 69.1,
+      "filtered_value": 69.1,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:03.800Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.906,
+      "filtered_value": 68.906,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:03.900Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 69.052,
+      "filtered_value": 69.052,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:04.000Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 69.367,
+      "filtered_value": 69.367,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:04.100Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.59,
+      "filtered_value": 68.59,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:04.200Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.358,
+      "filtered_value": 68.358,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:04.300Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 69.263,
+      "filtered_value": 69.263,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:04.400Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.881,
+      "filtered_value": 68.881,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:04.500Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.38,
+      "filtered_value": 68.38,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:04.600Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.266,
+      "filtered_value": 68.266,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:04.700Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.626,
+      "filtered_value": 68.626,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:04.800Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.815,
+      "filtered_value": 68.815,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:04.900Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.405,
+      "filtered_value": 68.405,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:05.000Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.908,
+      "filtered_value": 67.908,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:05.100Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.504,
+      "filtered_value": 68.504,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:05.200Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.441,
+      "filtered_value": 68.441,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:05.300Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.475,
+      "filtered_value": 68.475,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:05.400Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.491,
+      "filtered_value": 67.491,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:05.500Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 68.262,
+      "filtered_value": 68.262,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:05.600Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.798,
+      "filtered_value": 67.798,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:05.700Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.606,
+      "filtered_value": 67.606,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:05.800Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.253,
+      "filtered_value": 67.253,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:05.900Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.444,
+      "filtered_value": 67.444,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:06.000Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.639,
+      "filtered_value": 67.639,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:06.100Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.432,
+      "filtered_value": 67.432,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:06.200Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.078,
+      "filtered_value": 67.078,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:06.300Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.114,
+      "filtered_value": 67.114,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:06.400Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.642,
+      "filtered_value": 67.642,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:06.500Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 66.553,
+      "filtered_value": 66.553,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:06.600Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 66.545,
+      "filtered_value": 66.545,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:06.700Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.077,
+      "filtered_value": 67.077,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:06.800Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 67.381,
+      "filtered_value": 67.381,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:06.900Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 66.116,
+      "filtered_value": 66.116,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:07.000Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 66.062,
+      "filtered_value": 66.062,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:07.100Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 65.296,
+      "filtered_value": 65.296,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:07.200Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 66.437,
+      "filtered_value": 66.437,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:07.300Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 65.834,
+      "filtered_value": 65.834,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:07.400Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 65.268,
+      "filtered_value": 65.268,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:07.500Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 65.345,
+      "filtered_value": 65.345,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:07.600Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 65.036,
+      "filtered_value": 65.036,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:07.700Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 64.867,
+      "filtered_value": 64.867,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:07.800Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 64.799,
+      "filtered_value": 64.799,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:07.900Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 64.486,
+      "filtered_value": 64.486,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:08.000Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 65.191,
+      "filtered_value": 65.191,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:08.100Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 64.27,
+      "filtered_value": 64.27,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:08.200Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 64.052,
+      "filtered_value": 64.052,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:08.300Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 64.059,
+      "filtered_value": 64.059,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:08.400Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 64.187,
+      "filtered_value": 64.187,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:08.500Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 64.114,
+      "filtered_value": 64.114,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:08.600Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 63.764,
+      "filtered_value": 63.764,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:08.700Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 64.069,
+      "filtered_value": 64.069,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:08.800Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 62.289,
+      "filtered_value": 62.289,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:08.900Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 63.553,
+      "filtered_value": 63.553,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:09.000Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 63.368,
+      "filtered_value": 63.368,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:09.100Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 62.453,
+      "filtered_value": 62.453,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:09.200Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 62.982,
+      "filtered_value": 62.982,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:09.300Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 62.219,
+      "filtered_value": 62.219,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:09.400Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 62.507,
+      "filtered_value": 62.507,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:09.500Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 62.038,
+      "filtered_value": 62.038,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:09.600Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 62.265,
+      "filtered_value": 62.265,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:09.700Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 62.547,
+      "filtered_value": 62.547,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:09.800Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 62.058,
+      "filtered_value": 62.058,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:09.900Z",
+      "channel": "SPL_DBA_100MS",
+      "raw_value": 62.147,
+      "filtered_value": 62.147,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:00.000Z",
+      "channel": "LEQ_1S_DBA",
+      "raw_value": 66.857,
+      "filtered_value": 66.857,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:01.000Z",
+      "channel": "LEQ_1S_DBA",
+      "raw_value": 68.017,
+      "filtered_value": 68.017,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:02.000Z",
+      "channel": "LEQ_1S_DBA",
+      "raw_value": 68.72,
+      "filtered_value": 68.72,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:03.000Z",
+      "channel": "LEQ_1S_DBA",
+      "raw_value": 69.03,
+      "filtered_value": 69.03,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:04.000Z",
+      "channel": "LEQ_1S_DBA",
+      "raw_value": 68.71,
+      "filtered_value": 68.71,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:05.000Z",
+      "channel": "LEQ_1S_DBA",
+      "raw_value": 67.941,
+      "filtered_value": 67.941,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:06.000Z",
+      "channel": "LEQ_1S_DBA",
+      "raw_value": 67.084,
+      "filtered_value": 67.084,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:07.000Z",
+      "channel": "LEQ_1S_DBA",
+      "raw_value": 65.382,
+      "filtered_value": 65.382,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:08.000Z",
+      "channel": "LEQ_1S_DBA",
+      "raw_value": 64.007,
+      "filtered_value": 64.007,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:09.000Z",
+      "channel": "LEQ_1S_DBA",
+      "raw_value": 62.478,
+      "filtered_value": 62.478,
+      "unit": "dBA",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:00.000Z",
+      "channel": "EVENT_SIREN_FLAG",
+      "raw_value": 0.0,
+      "filtered_value": 0.0,
+      "unit": "flag",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:01.000Z",
+      "channel": "EVENT_SIREN_FLAG",
+      "raw_value": 0.0,
+      "filtered_value": 0.0,
+      "unit": "flag",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:02.000Z",
+      "channel": "EVENT_SIREN_FLAG",
+      "raw_value": 0.0,
+      "filtered_value": 0.0,
+      "unit": "flag",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:03.000Z",
+      "channel": "EVENT_SIREN_FLAG",
+      "raw_value": 0.0,
+      "filtered_value": 0.0,
+      "unit": "flag",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:04.000Z",
+      "channel": "EVENT_SIREN_FLAG",
+      "raw_value": 0.0,
+      "filtered_value": 0.0,
+      "unit": "flag",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:05.000Z",
+      "channel": "EVENT_SIREN_FLAG",
+      "raw_value": 0.0,
+      "filtered_value": 0.0,
+      "unit": "flag",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:06.000Z",
+      "channel": "EVENT_SIREN_FLAG",
+      "raw_value": 0.0,
+      "filtered_value": 0.0,
+      "unit": "flag",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:07.000Z",
+      "channel": "EVENT_SIREN_FLAG",
+      "raw_value": 0.0,
+      "filtered_value": 0.0,
+      "unit": "flag",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:08.000Z",
+      "channel": "EVENT_SIREN_FLAG",
+      "raw_value": 0.0,
+      "filtered_value": 0.0,
+      "unit": "flag",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-02T12:00:09.000Z",
+      "channel": "EVENT_SIREN_FLAG",
+      "raw_value": 0.0,
+      "filtered_value": 0.0,
+      "unit": "flag",
+      "quality_flag": "GOOD"
+    }
+  ]
+}

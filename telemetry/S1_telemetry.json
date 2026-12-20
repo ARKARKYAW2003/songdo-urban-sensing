@@ -1,0 +1,811 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-10-24T04:34:50.000Z",
+  "station_id": "STATION_CONVENSIA",
+  "latitude": 37.3888,
+  "longitude": 126.6534,
+  "records": [
+    {
+      "timestamp": "2026-10-24T04:34:50.000Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.005Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.010Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.015Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.020Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.025Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000343,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.030Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.035Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.040Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000457,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.045Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.050Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.055Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003657,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.060Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.065Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.070Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003543,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.075Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.080Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.085Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000343,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.090Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.095Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.100Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000457,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.105Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.110Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.115Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003657,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.120Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.125Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.130Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003543,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.135Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.140Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.145Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000343,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.150Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.155Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.160Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000457,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.165Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.170Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.175Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003657,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.180Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.185Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.190Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003543,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.195Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.200Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.205Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000343,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.210Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.215Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.220Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000457,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.225Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.230Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.235Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003657,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.240Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.245Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.250Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003543,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.255Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.260Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.265Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000343,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.270Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.275Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.280Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000457,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.285Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.290Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.295Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003657,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.300Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.305Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.310Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003543,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.315Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.320Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.325Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000343,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.330Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.335Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.340Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000457,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.345Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.350Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.355Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003657,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.360Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.365Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.370Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003543,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.375Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.380Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.385Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000343,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.390Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.395Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.400Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000457,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.405Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.410Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.415Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003657,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.420Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.425Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.430Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003543,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.435Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.440Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.445Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000343,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.450Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.455Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": -0.000571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.460Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.000457,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.465Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.470Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 1,
+      "filtered_value": 0.004,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.475Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003657,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.480Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004229,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.485Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.004571,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.490Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.003543,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    },
+    {
+      "timestamp": "2026-10-24T04:34:50.495Z",
+      "channel": "PED_PIR_COUNT",
+      "raw_value": 0,
+      "filtered_value": 0.0,
+      "unit": "people",
+      "quality_flag": "GOOD"
+    }
+  ],
+  "synthetic_data": true,
+  "note": "Example S1-5 telemetry output included for demonstration; MATLAB run regenerates this file."
+}
